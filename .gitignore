@@ -1,0 +1,18 @@
+# Secrets / runtime
+.env
+*.pem
+*.key
+/etc/jojonet/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Archives (optional local builds)
+*.zip
+
+# Windows binaries
+*.exe

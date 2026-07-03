@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.sh text eol=lf
+jojonet text eol=lf
+install.sh text eol=lf
+README.md text eol=lf
+README.fa.md text eol=lf
